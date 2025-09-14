@@ -12,8 +12,7 @@ protocol Stack {
 }
 
 struct IntStack: Stack {
-    // this line can be removed and the compiler will read the line 17 and discover the type by it self
-    typealias  ElementType = Int
+    // we removed : typealias  ElementType = Int // and it still working
     private var values = [Int]()
     
     mutating func pop() -> Int? {
